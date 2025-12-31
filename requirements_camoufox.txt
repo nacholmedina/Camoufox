@@ -1,0 +1,4 @@
+# Camoufox Testing Suite Requirements
+camoufox[geoip]>=0.4.11
+requests>=2.32.0
+
